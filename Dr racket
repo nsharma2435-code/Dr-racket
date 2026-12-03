@@ -1,0 +1,6 @@
+(define calculate
+  (lambda (num)
+    (displayln "Calculating your number...")
+    (+ num 10)))
+
+(calculate 20)
